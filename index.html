@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Aarifa 🤍❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ffd1dc,#ff9aa2);
+    color:#fff;
+    overflow:hidden;
+}
+
+.page{
+    display:none;
+    height:100vh;
+    width:100vw;
+    text-align:center;
+    padding:25px;
+    box-sizing:border-box;
+}
+
+.page.active{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+h1{
+    font-size:2.1rem;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:1.15rem;
+    max-width:90%;
+    line-height:1.6;
+}
+
+button{
+    margin-top:40px;
+    padding:12px 40px;
+    font-size:1.1rem;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#e75480;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* gifts */
+.gifts{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.gift{
+    background:rgba(255,255,255,0.2);
+    padding:20px;
+    border-radius:20px;
+    width:140px;
+    font-size:1.1rem;
+}
+
+.gift img{
+    width:100%;
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+    <h1>Happiest Rose Day<br>my Aarifa 🤍❤️ 🌹</h1>
+    <p>
+        Think u deserve everyday flowers,<br>
+        not only on Rose Day or Flower Day
+    </p>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+    <h1>Virtual Gifts for You 💝</h1>
+    <div class="gifts">
+        <div class="gift">
+            🌸🌷🌼  
+            <p>Flowers for you</p>
+        </div>
+        <div class="gift">
+            💗  
+            <p>Love u</p>
+        </div>
+    </div>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+    <p>
+        am very guilty…<br><br>
+        mujhe woh flowers nhi fekna chahiye<br>
+        m jyda hi gussa hogya tha<br><br>
+        mene aj tak kbhi kisi ko itna disrespect nhi kara  
+        sry for that<br><br>
+        idk what to say next…  
+        mujhe bahot laga jb ghr aane ke baad  
+        m yeh socha toh<br><br>
+        I never disrespect before any1 else
+    </p>
+</div>
+
+<script>
+let page = 0;
+const pages = document.querySelectorAll(".page");
+
+function nextPage(){
+    pages[page].classList.remove("active");
+    page++;
+    pages[page].classList.add("active");
+}
+</script>
+
+</body>
+</html>
